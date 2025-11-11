@@ -1,0 +1,12 @@
+{
+"games": [
+{ "name": "Slope", "link": "https://y8.com/games/slope" },
+{ "name": "Moto X3M", "link": "https://y8.com/games/moto_x3m" },
+{ "name": "1v1.lol", "link": "https://1v1.lol" },
+{ "name": "Krunker", "link": "https://krunker.io" },
+{ "name": "Run 3", "link": "https://run3.io" },
+{ "name": "Stickman Hook", "link": "https://stickmanhook.io" },
+{ "name": "Subway Surfers", "link": "https://subwaysurfers.com" },
+{ "name": "Tunnel Rush", "link": "https://tunnelrush.io" }
+]
+}
