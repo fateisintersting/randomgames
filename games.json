@@ -7,6 +7,62 @@
 { "name": "Run 3", "link": "https://run3.io" },
 { "name": "Stickman Hook", "link": "https://stickmanhook.io" },
 { "name": "Subway Surfers", "link": "https://subwaysurfers.com" },
-{ "name": "Tunnel Rush", "link": "https://tunnelrush.io" }
+{ "name": "Tunnel Rush", "link": "https://tunnelrush.io" },
+{"name": "SmashKart","link":"https://smashkarts.io/"},
+{
+    "name": "Forge of Empires",
+    "link": "https://www.forgeofempires.com/",
+    "genre": "Strategy, City-Builder"
+  },
+  {
+    "name": "Skribbl.io",
+    "link": "https://skribbl.io/",
+    "genre": "Puzzle, Social, Drawing"
+  },
+  {
+    "name": "Goodgame Empire",
+    "link": "https://empire.goodgamestudios.com/",
+    "genre": "Strategy, MMO"
+  },
+  {
+    "name": "TETR.IO",
+    "link": "https://tetr.io/",
+    "genre": "Puzzle, Multiplayer"
+  },
+  {
+    "name": "Shell Shockers",
+    "link": "https://shellshockers.io/",
+    "genre": "Action, FPS, .io"
+  },
+  {
+    "name": "Elvenar",
+    "link": "https://en.elvenar.com/",
+    "genre": "Strategy, City-Builder"
+  },
+  {
+    "name": "War Brokers (.io)",
+    "link": "https://warbrokers.io/",
+    "genre": "Action, FPS, Battle Royale"
+  },
+  {
+    "name": "Chess Free",
+    "link": "https://www.crazygames.com/game/chess-free",
+    "genre": "Strategy, Puzzle, Board"
+  },
+  {
+    "name": "Paper.io 2",
+    "link": "https://paper-io.com/",
+    "genre": "Strategy, .io"
+  },
+  {
+    "name": "Slither.io",
+    "link": "https://slither.io/",
+    "genre": "Action, .io"
+  },
+  {
+    "name": "Wordle",
+    "link": "https://www.nytimes.com/games/wordle/index.html",
+    "genre": "Puzzle, Word"
+  }
 ]
 }
